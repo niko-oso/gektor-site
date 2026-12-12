@@ -417,8 +417,10 @@ main>section:not(.hero),.ftr{position:relative;margin-top:calc(var(--stack) * -1
    ========================================================= */
 .seo{padding:calc(clamp(64px,7vw,104px) + var(--stack)) 0 calc(clamp(64px,7vw,104px) + var(--stack))}
 .seo__card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);padding:clamp(28px,4vw,60px);border-radius:var(--rc);background:var(--white);box-shadow:0 30px 60px -48px rgba(11,16,22,.35)}
-.seo__h{margin-bottom:28px}
+.seo__top{grid-column:1/-1;margin-bottom:clamp(-8px,-1vw,0px)}
+.seo__h{max-width:900px}
 .seo__facts li{display:flex;align-items:center;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.seo__facts li:first-child{padding-top:0;border-top:0}
 .seo__facts b{flex:none;min-width:96px;font:500 44px/1 var(--f-head);color:var(--accent);letter-spacing:-.01em}
 .seo__facts span{color:var(--muted);font-size:14px;line-height:1.45}
 .seo__item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:24px 0;border-top:1px solid var(--line)}
