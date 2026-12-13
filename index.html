@@ -8,18 +8,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></symbol>
+  <symbol id="i-arr-l" viewBox="0 0 24 24"><path d="M20 12H5m5-6-6 6 6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6m5.6 5.6 3.6 3.6m0-12.8-3.6 3.6m-5.6 5.6-3.6 3.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path class="fill" d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM8.6 14l9.2-5.8c.4-.3.8-.1.5.2l-7.7 7-.3 3.2Z"/></symbol>
+  <symbol id="i-vk" viewBox="0 0 24 24"><path class="fill" d="M12.8 18C6.3 18 2.6 13.5 2.4 6h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6.1h-3.4c-.7-2.3-2.6-4.1-4.9-4.3V18Z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 40 40"><path d="M20 2 36 11v18L20 38 4 29V11Z" stroke-width="2"/><path d="M14 12v16M26 12v16M14 20h12" stroke-width="2.4"/></symbol>
+</svg>
 
 <!-- ============ ШАПКА ============ -->
 <header class="hdr" id="hdr">
   <div class="hdr__top">
     <div class="wrap hdr__top-in">
       <a class="logo" href="index.html" aria-label="Гектор — на главную">
-        <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40"><path d="M20 2 36 11v18L20 38 4 29V11Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12v16M26 12v16M14 20h12" stroke="currentColor" stroke-width="2.4"/></svg>
-        </span>
+        <span class="logo__mark" aria-hidden="true"><svg><use href="#i-logo"/></svg></span>
         <span class="logo__txt"><b>Гектор</b><small>Международный центр подготовки спасателей</small></span>
       </a>
       <ul class="hdr__info">
@@ -31,8 +41,8 @@
       <div class="hdr__tools">
         <div class="lang"><a class="is-on" href="#">RU</a><a href="#">EN</a></div>
         <div class="soc">
-          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM8.6 14l9.2-5.8c.4-.3.8-.1.5.2l-7.7 7-.3 3.2Z"/></svg></a>
-          <a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 24 24"><path d="M12.8 18C6.3 18 2.6 13.5 2.4 6h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6.1h-3.4c-.7-2.3-2.6-4.1-4.9-4.3V18Z"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
+          <a href="#" aria-label="ВКонтакте"><svg><use href="#i-vk"/></svg></a>
         </div>
         <a class="hdr__lk" href="#"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Личный кабинет</span></a>
       </div>
@@ -43,7 +53,7 @@
     <div class="wrap">
       <ul class="nav">
         <li class="nav__it has-dd">
-          <a href="#" class="nav__a">Курсы<i></i></a>
+          <a href="#courses" class="nav__a">Курсы<i></i></a>
           <div class="dd dd--mega">
             <div class="dd__col">
               <p class="dd__h"><span>01</span>Начальная подготовка</p>
@@ -63,12 +73,12 @@
               <a href="#">Первая помощь в походе</a>
               <a href="#">Первая помощь при горовосхождениях</a>
             </div>
-            <a class="dd__all" href="#">Все курсы <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+            <a class="dd__all" href="#courses">Все курсы <svg><use href="#i-arr"/></svg></a>
           </div>
         </li>
         <li class="nav__it"><a href="#" class="nav__a">Расписание курсов</a></li>
         <li class="nav__it has-dd">
-          <a href="#" class="nav__a">Благотворительность<i></i></a>
+          <a href="#mission" class="nav__a">Благотворительность<i></i></a>
           <div class="dd">
             <a href="#">Патриотическое воспитание молодёжи</a>
             <a href="#">Поддержка детей-сирот</a>
@@ -79,17 +89,17 @@
           </div>
         </li>
         <li class="nav__it has-dd">
-          <a href="#" class="nav__a">Информация<i></i></a>
+          <a href="#about" class="nav__a">Информация<i></i></a>
           <div class="dd">
             <a href="#">О нас</a>
             <a href="#">Наши инструкторы</a>
             <a href="#">Контакты</a>
           </div>
         </li>
-        <li class="nav__it"><a href="#" class="nav__a">Новости</a></li>
+        <li class="nav__it"><a href="#news" class="nav__a">Новости</a></li>
         <li class="nav__it has-dd">
           <a href="#" class="nav__a">Библиотека спасателя<i></i></a>
-          <div class="dd">
+          <div class="dd dd--end">
             <a href="#">Сведения об образовательной организации</a>
           </div>
         </li>
@@ -140,7 +150,7 @@
           <a href="#">Контакты</a>
         </div>
       </li>
-      <li><a href="#">Новости</a></li>
+      <li><a href="#news">Новости</a></li>
       <li class="mnav__grp">
         <button class="mnav__btn">Библиотека спасателя<i></i></button>
         <div class="mnav__sub">
@@ -154,7 +164,7 @@
       <p>Москва, ул. Большая Филёвская, д.&nbsp;18<br>Пн–Вс 10:00–22:00</p>
       <div class="mnav__row">
         <div class="lang"><a class="is-on" href="#">RU</a><a href="#">EN</a></div>
-        <a class="btn btn--line btn--sm" href="#">Личный кабинет</a>
+        <a class="btn btn--glass btn--sm" href="#">Личный кабинет</a>
       </div>
     </div>
   </div>
@@ -163,41 +173,44 @@
 <main>
 
 <!-- ============ 1. БАННЕР ============ -->
-<section class="hero">
-  <div class="hero__bg" style="background-image:url(assets/img/sc-mountains.svg)"></div>
+<section class="hero" id="hero">
+  <div class="hero__slides" aria-hidden="true">
+    <div class="hero__slide hero__slide--boat is-on" style="background-image:url(assets/img/hero-wave.jpg)"></div>
+    <div class="hero__slide hero__slide--dive" style="background-image:url(assets/img/hero-school.jpg)"></div>
+    <div class="hero__slide" style="background-image:url(assets/img/hero-mountains.jpg)"></div>
+  </div>
   <div class="hero__shade"></div>
+  <div class="hero__coord" aria-hidden="true">55°44′N · 37°29′E</div>
   <div class="wrap hero__in">
     <div class="hero__main">
       <p class="eyebrow eyebrow--light"><span></span>Первая помощь и спасение · вода и горы</p>
       <h1 class="hero__title">Готовим спасателей.<br><em>Помогаем людям.</em></h1>
       <p class="hero__sub">Профессиональное обучение + социальные инициативы</p>
       <div class="hero__btns">
-        <a class="btn btn--accent" href="#courses">Выбрать курс <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+        <a class="btn btn--accent" href="#courses">Выбрать курс <svg><use href="#i-arr"/></svg></a>
         <a class="btn btn--glass" href="#mission">Благотворительность</a>
       </div>
     </div>
-    <ol class="hero__idx" aria-label="Направления">
-      <li class="is-on"><span>Вода</span><b>01</b></li>
-      <li><span>Горы</span><b>02</b></li>
-      <li><span>Медицина</span><b>03</b></li>
-    </ol>
-    <div class="hero__coord" aria-hidden="true">55°44′N · 37°29′E</div>
+    <div class="hero__count" aria-hidden="true"><b id="heroNum">01</b><span>/ 03</span></div>
   </div>
   <div class="wrap hero__dirs">
-    <a class="hdir is-on" href="#">
-      <b>Начальная подготовка</b>
-      <span>Первая доврачебная помощь, спасатель на&nbsp;воде, матрос-спасатель</span>
-      <i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i>
+    <a class="hdir is-on" href="#courses" data-slide="0">
+      <span class="hdir__img" style="background-image:url(assets/img/c-base.jpg)"></span>
+      <span class="hdir__txt"><b>Начальная подготовка</b><span>Первая доврачебная помощь, спасатель на&nbsp;воде, <span style="white-space:nowrap">матрос-спасатель</span></span></span>
+      <i class="hdir__go"><svg><use href="#i-go"/></svg></i>
+      <s class="hdir__bar"></s>
     </a>
-    <a class="hdir" href="#">
-      <b>Водолазное направление</b>
-      <span>NDL Medic First Aid, Rescue Diver, водолазная медицина</span>
-      <i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i>
+    <a class="hdir" href="#courses" data-slide="1">
+      <span class="hdir__img" style="background-image:url(assets/img/c-divers.jpg)"></span>
+      <span class="hdir__txt"><b>Водолазное направление</b><span>NDL Medic First Aid, Rescue Diver, водолазная медицина</span></span>
+      <i class="hdir__go"><svg><use href="#i-go"/></svg></i>
+      <s class="hdir__bar"></s>
     </a>
-    <a class="hdir" href="#">
-      <b>Альпинизм и туризм</b>
-      <span>Первая помощь в&nbsp;походе и&nbsp;при горовосхождениях</span>
-      <i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i>
+    <a class="hdir" href="#courses" data-slide="2">
+      <span class="hdir__img" style="background-image:url(assets/img/c-mount.jpg)"></span>
+      <span class="hdir__txt"><b>Альпинизм и туризм</b><span>Первая помощь в&nbsp;походе и&nbsp;при горовосхождениях</span></span>
+      <i class="hdir__go"><svg><use href="#i-go"/></svg></i>
+      <s class="hdir__bar"></s>
     </a>
   </div>
 </section>
@@ -205,13 +218,10 @@
 <!-- ============ 2. О ЦЕНТРЕ ============ -->
 <section class="sec sec--light about" id="about">
   <div class="wrap about__grid">
-    <div class="about__poster" style="background-image:url(assets/img/sc-snow.svg)">
-      <div class="about__poster-top">
-        <b>Гектор</b><span>®</span>
-      </div>
-      <p class="about__vert">Вода&nbsp;·&nbsp;Горы&nbsp;·&nbsp;Медицина</p>
-      <div class="about__poster-bot">
-        <span>Москва</span><span>с 2026</span>
+    <div class="about__poster">
+      <div class="about__photo" style="background-image:url(assets/img/about-ice.jpg)">
+        <p class="about__vert">Вода&nbsp;·&nbsp;Горы&nbsp;·&nbsp;Медицина</p>
+        <div class="about__fact"><b>50+</b><span>лет суммарного опыта инструкторов</span></div>
       </div>
     </div>
     <div class="about__body">
@@ -219,8 +229,9 @@
       <h2 class="h2 about__q">Кто мы?</h2>
       <p class="lead">«Гектор» объединяет экспертов-практиков в&nbsp;области спасения и&nbsp;медицины в&nbsp;команду социально ответственных людей.</p>
       <div class="about__spec">
-        <span>Специализация</span>
-        <p>Первая помощь и&nbsp;спасение в&nbsp;водолазном деле, альпинизме и&nbsp;спортивном туризме</p>
+        <i class="about__spec-ic"><svg><use href="#i-buoy"/></svg></i>
+        <div><span>Специализация</span>
+        <p>Первая помощь и&nbsp;спасение в&nbsp;водолазном деле, альпинизме и&nbsp;спортивном туризме</p></div>
       </div>
       <h3 class="about__vh">Наши ценности</h3>
       <ol class="values">
@@ -230,13 +241,14 @@
         <li><b>04</b><div><h4>Патриотизм</h4><p>Воспитываем готовность служить обществу и&nbsp;защищать людей&nbsp;— это основа миссии центра.</p></div></li>
         <li><b>05</b><div><h4>Благотворительность</h4><p>Претворяем в&nbsp;жизнь социально значимые проекты и&nbsp;даём доступ к&nbsp;обучению тем, кто в&nbsp;нём особенно нуждается.</p></div></li>
       </ol>
-      <a class="btn btn--dark" href="#">Подробнее о нас <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+      <a class="btn btn--dark" href="#">Подробнее о нас <svg><use href="#i-arr"/></svg></a>
     </div>
   </div>
 </section>
 
 <!-- ============ 3. В ЦИФРАХ ============ -->
 <section class="sec sec--dark nums">
+  <div class="nums__bg" style="background-image:url(assets/img/bg-deep.jpg)" aria-hidden="true"></div>
   <div class="topo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="sec__head sec__head--row">
@@ -246,10 +258,10 @@
       </div>
     </div>
     <div class="nums__grid">
-      <div class="num"><b data-count="50">50<sup>+</sup></b><h4>лет</h4><p>суммарного опыта инструкторов в&nbsp;дайвинге, водолазном деле и&nbsp;альпинизме</p></div>
-      <div class="num"><b data-count="10">10</b><h4>направлений</h4><p>подготовки: от&nbsp;базового курса первой доврачебной помощи до&nbsp;глубоководных спусков и&nbsp;аварийно-спасательных работ на&nbsp;море и&nbsp;в&nbsp;горах</p></div>
-      <div class="num"><b data-count="80">80<sup>%</sup></b><h4>практики</h4><p>учебного времени отведено отработке практических навыков</p></div>
-      <div class="num"><b data-count="6">6</b><h4>направлений</h4><p>благотворительной и&nbsp;научной деятельности</p></div>
+      <div class="num"><b>50<sup>+</sup></b><h4>лет</h4><p>суммарного опыта инструкторов в&nbsp;дайвинге, водолазном деле и&nbsp;альпинизме</p></div>
+      <div class="num"><b>10</b><h4>направлений</h4><p>подготовки: от&nbsp;базового курса первой доврачебной помощи до&nbsp;глубоководных спусков и&nbsp;аварийно-спасательных работ на&nbsp;море и&nbsp;в&nbsp;горах</p></div>
+      <div class="num num--accent"><b>80<sup>%</sup></b><h4>практики</h4><p>учебного времени отведено отработке практических навыков</p><span class="num__bar"><i></i></span></div>
+      <div class="num"><b>6</b><h4>направлений</h4><p>благотворительной и&nbsp;научной деятельности</p></div>
     </div>
   </div>
 </section>
@@ -265,7 +277,8 @@
       <p class="sec__note">Учим так, чтобы алгоритм вспоминался сам&nbsp;— в&nbsp;холодной воде, на&nbsp;склоне, в&nbsp;стрессе.</p>
     </div>
     <div class="adv__grid">
-      <article class="adv__photo" style="background-image:url(assets/img/sc-sea.svg)">
+      <article class="adv__photo" style="background-image:url(assets/img/adv-instructor.jpg)">
+        <span class="chip chip--glass">80% практики</span>
         <p>Отработка в&nbsp;условиях, максимально близких к&nbsp;реальным</p>
       </article>
       <article class="advc">
@@ -294,83 +307,94 @@
 
 <!-- ============ 5. ПОПУЛЯРНЫЕ КУРСЫ ============ -->
 <section class="sec sec--dark courses" id="courses">
+  <div class="topo" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="sec__head sec__head--center">
-      <p class="eyebrow eyebrow--light eyebrow--c"><span></span>Создайте навык, который спасает<span></span></p>
-      <h2 class="h2">Популярные курсы</h2>
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow eyebrow--light"><span></span>Создайте навык, который спасает</p>
+        <h2 class="h2">Популярные курсы</h2>
+      </div>
+      <a class="btn btn--glass sec__head-btn" href="#">Все курсы <svg><use href="#i-arr"/></svg></a>
     </div>
     <div class="slider" data-slider>
       <div class="slider__track">
         <article class="course">
-          <div class="course__img" style="background-image:url(assets/img/sc-hills.svg)"><span class="tag">Начальная подготовка</span></div>
+          <a class="course__img" href="#"><img src="assets/img/c-base.jpg" alt="Отработка компрессий грудной клетки на манекене" loading="lazy"><span class="chip chip--glass">Начальная подготовка</span></a>
           <div class="course__body">
-            <h3>Базовый курс первой доврачебной помощи</h3>
+            <h3><a href="#">Базовый курс первой доврачебной помощи</a></h3>
             <p>Как не&nbsp;растеряться и&nbsp;помочь без вреда до&nbsp;приезда медиков. Отработка на&nbsp;манекенах.</p>
-            <ul class="course__meta"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 день · 8 часов</li><li class="course__price">от&nbsp;4&nbsp;000&nbsp;₽</li></ul>
-            <a class="course__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+            <ul class="course__meta"><li><svg><use href="#i-clock"/></svg>1 день · 8 часов</li><li class="course__price">от&nbsp;4&nbsp;000&nbsp;₽</li></ul>
+            <a class="course__more" href="#">Подробнее <svg><use href="#i-arr"/></svg></a>
           </div>
         </article>
         <article class="course">
-          <div class="course__img" style="background-image:url(assets/img/sc-coast.svg)"><span class="tag">Начальная подготовка</span></div>
+          <a class="course__img" href="#"><img src="assets/img/n-buoy.jpg" alt="Спасательный круг у воды" loading="lazy"><span class="chip chip--glass">Начальная подготовка</span></a>
           <div class="course__body">
-            <h3>Спасатель на&nbsp;воде</h3>
+            <h3><a href="#">Спасатель на&nbsp;воде</a></h3>
             <p>Приёмы освобождения от&nbsp;захватов, буксировка пострадавшего и&nbsp;реанимация на&nbsp;берегу.</p>
-            <ul class="course__meta"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 дней · 40 часов</li><li class="course__price">от&nbsp;18&nbsp;000&nbsp;₽</li></ul>
-            <a class="course__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+            <ul class="course__meta"><li><svg><use href="#i-clock"/></svg>5 дней · 40 часов</li><li class="course__price">от&nbsp;18&nbsp;000&nbsp;₽</li></ul>
+            <a class="course__more" href="#">Подробнее <svg><use href="#i-arr"/></svg></a>
           </div>
         </article>
         <article class="course">
-          <div class="course__img" style="background-image:url(assets/img/sc-sea.svg)"><span class="tag">Водолазное направление</span></div>
+          <a class="course__img" href="#"><img src="assets/img/c-diver.jpg" alt="Дайвер и морская черепаха" loading="lazy"><span class="chip chip--glass">Водолазное направление</span></a>
           <div class="course__body">
-            <h3>NDL Rescue Diver</h3>
+            <h3><a href="#">NDL Rescue Diver</a></h3>
             <p>Предотвращение и&nbsp;управление аварийными ситуациями под водой, поиск и&nbsp;подъём дайвера.</p>
-            <ul class="course__meta"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 дня · 32 часа</li><li class="course__price">от&nbsp;32&nbsp;000&nbsp;₽</li></ul>
-            <a class="course__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+            <ul class="course__meta"><li><svg><use href="#i-clock"/></svg>4 дня · 32 часа</li><li class="course__price">от&nbsp;32&nbsp;000&nbsp;₽</li></ul>
+            <a class="course__more" href="#">Подробнее <svg><use href="#i-arr"/></svg></a>
           </div>
         </article>
         <article class="course">
-          <div class="course__img" style="background-image:url(assets/img/sc-snow.svg)"><span class="tag">Альпинизм</span></div>
+          <a class="course__img" href="#"><img src="assets/img/c-mount.jpg" alt="Заснеженная вершина" loading="lazy"><span class="chip chip--glass">Альпинизм</span></a>
           <div class="course__body">
-            <h3>Первая помощь при горовосхождениях</h3>
+            <h3><a href="#">Первая помощь при горовосхождениях</a></h3>
             <p>Травмы, переохлаждение и&nbsp;горная болезнь: действия группы вдали от&nbsp;эвакуации.</p>
-            <ul class="course__meta"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 дня · 24 часа</li><li class="course__price">от&nbsp;15&nbsp;000&nbsp;₽</li></ul>
-            <a class="course__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+            <ul class="course__meta"><li><svg><use href="#i-clock"/></svg>3 дня · 24 часа</li><li class="course__price">от&nbsp;15&nbsp;000&nbsp;₽</li></ul>
+            <a class="course__more" href="#">Подробнее <svg><use href="#i-arr"/></svg></a>
+          </div>
+        </article>
+        <article class="course">
+          <a class="course__img" href="#"><img src="assets/img/c-hike.jpg" alt="Туристы на горной тропе" loading="lazy"><span class="chip chip--glass">Спортивный туризм</span></a>
+          <div class="course__body">
+            <h3><a href="#">Первая помощь в&nbsp;походе</a></h3>
+            <p>Аптечка, транспортировка и&nbsp;помощь при травмах там, где нет связи и&nbsp;дорог.</p>
+            <ul class="course__meta"><li><svg><use href="#i-clock"/></svg>2 дня · 16 часов</li><li class="course__price">от&nbsp;9&nbsp;000&nbsp;₽</li></ul>
+            <a class="course__more" href="#">Подробнее <svg><use href="#i-arr"/></svg></a>
           </div>
         </article>
       </div>
       <div class="slider__ctrl">
         <div class="slider__bar"><i></i></div>
         <div class="slider__arrows">
-          <button class="arr" data-prev aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M20 12H5m5-6-6 6 6 6"/></svg></button>
-          <button class="arr" data-next aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></button>
+          <button class="arr" data-prev aria-label="Назад"><svg><use href="#i-arr-l"/></svg></button>
+          <button class="arr" data-next aria-label="Вперёд"><svg><use href="#i-arr"/></svg></button>
         </div>
       </div>
     </div>
-    <div class="center"><a class="btn btn--line-light" href="#">Все курсы <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
 <!-- ============ 6. МИССИЯ ============ -->
 <section class="sec mission" id="mission">
-  <div class="mission__bg" style="background-image:url(assets/img/sc-night.svg)"></div>
-  <div class="wrap mission__in">
-    <div class="mission__head">
-      <div>
-        <p class="eyebrow eyebrow--light"><span></span>Волонтёрство в действии</p>
-        <h2 class="h2 h2--xl">Наша миссия&nbsp;—<br>помогать</h2>
+  <div class="wrap">
+    <div class="bento">
+      <div class="mintro">
+        <p class="eyebrow eyebrow--light"><span></span>Волонтёрство в&nbsp;действии</p>
+        <h2 class="h2">Наша миссия&nbsp;—<br>помогать</h2>
+        <p class="mintro__txt">«Гектор»&nbsp;— это не&nbsp;только обучение. Мы&nbsp;ведём благотворительные и&nbsp;просветительские проекты: поддерживаем детей и&nbsp;ветеранов, развиваем молодёжь, науку и&nbsp;заботу о&nbsp;природе.</p>
+        <p class="mintro__stat"><b>6</b><span>направлений благотворительной и&nbsp;научной деятельности</span></p>
+        <div class="mintro__btns">
+          <a class="btn btn--accent" href="#">Стать частью команды</a>
+          <a class="btn btn--glass" href="#">Поддержать проекты</a>
+        </div>
       </div>
-      <div class="mission__btns">
-        <a class="btn btn--accent" href="#">Стать частью команды</a>
-        <a class="btn btn--glass" href="#">Поддержать проекты</a>
-      </div>
-    </div>
-    <div class="mgrid">
-      <a class="mcard" href="#"><span class="mcard__n">01</span><h3>Патриотическое воспитание молодёжи</h3><p>Формируем уважение к&nbsp;истории страны, прививаем ценности гражданской ответственности и&nbsp;готовности помогать.</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
-      <a class="mcard" href="#"><span class="mcard__n">02</span><h3>Поддержка детей-сирот и&nbsp;детей, оставшихся без попечения родителей</h3><p>Реализуем развивающие программы, помогаем в&nbsp;социальной адаптации и&nbsp;профориентации. Обучаем профессии «Спасатель».</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
-      <a class="mcard" href="#"><span class="mcard__n">03</span><h3>Популяризация здорового образа жизни</h3><p>Организуем спортивные мероприятия и&nbsp;мастер-классы с&nbsp;известными спортсменами.</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
-      <a class="mcard" href="#"><span class="mcard__n">04</span><h3>Помощь ветеранам боевых действий и&nbsp;их&nbsp;семьям</h3><p>Помогаем в&nbsp;реабилитации ветеранов СВО и&nbsp;других конфликтов, а&nbsp;также их&nbsp;семьям.</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
-      <a class="mcard" href="#"><span class="mcard__n">05</span><h3>Экологическое просвещение и&nbsp;акции</h3><p>Участвуем в&nbsp;субботниках и&nbsp;уборке территорий, возглавляем экологические десанты, вовлекаем молодёжь в&nbsp;заботу о&nbsp;природе.</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
-      <a class="mcard" href="#"><span class="mcard__n">06</span><h3>Научная работа</h3><p>Поддерживаем исследования школьников и&nbsp;студентов в&nbsp;области океанологии и&nbsp;горного дела&nbsp;— развиваем научный потенциал будущих спасателей.</p><i>Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></i></a>
+      <a class="mtile mtile--1" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-youth.jpg)"></span><span class="mtile__n">01</span><span class="mtile__body"><h3>Патриотическое воспитание молодёжи</h3><span class="mtile__more"><p>Формируем уважение к&nbsp;истории страны, прививаем ценности гражданской ответственности и&nbsp;готовности помогать.</p></span></span></a>
+      <a class="mtile mtile--2" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-kids.jpg)"></span><span class="mtile__n">02</span><span class="mtile__body"><h3>Поддержка детей-сирот и&nbsp;детей, оставшихся без попечения родителей</h3><span class="mtile__more"><p>Развивающие программы, социальная адаптация и&nbsp;профориентация. Обучаем профессии «Спасатель».</p></span></span></a>
+      <a class="mtile mtile--3" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-sport.jpg)"></span><span class="mtile__n">03</span><span class="mtile__body"><h3>Популяризация здорового образа жизни</h3><span class="mtile__more"><p>Организуем спортивные мероприятия и&nbsp;мастер-классы с&nbsp;известными спортсменами.</p></span></span></a>
+      <a class="mtile mtile--4" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-veterans.jpg)"></span><span class="mtile__n">04</span><span class="mtile__body"><h3>Помощь ветеранам боевых действий и&nbsp;их&nbsp;семьям</h3><span class="mtile__more"><p>Помогаем в&nbsp;реабилитации ветеранов СВО и&nbsp;других конфликтов, а&nbsp;также их&nbsp;семьям.</p></span></span></a>
+      <a class="mtile mtile--5" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-eco.jpg)"></span><span class="mtile__n">05</span><span class="mtile__body"><h3>Экологическое просвещение и&nbsp;акции</h3><span class="mtile__more"><p>Субботники, уборка территорий и&nbsp;экологические десанты&nbsp;— вовлекаем молодёжь в&nbsp;заботу о&nbsp;природе.</p></span></span></a>
+      <a class="mtile mtile--6" href="#"><span class="mtile__img" style="background-image:url(assets/img/m-science.jpg)"></span><span class="mtile__n">06</span><span class="mtile__body"><h3>Научная работа</h3><span class="mtile__more"><p>Поддерживаем исследования школьников и&nbsp;студентов в&nbsp;области океанологии и&nbsp;горного дела&nbsp;— развиваем научный потенциал будущих спасателей.</p></span></span></a>
     </div>
   </div>
 </section>
@@ -383,45 +407,49 @@
         <p class="eyebrow"><span></span>Отзывы выпускников</p>
         <h2 class="h2">Говорят те, кто прошёл подготовку</h2>
       </div>
-      <div class="rating"><b>4,9</b><div><span class="stars">★★★★★</span><small>на основе 120+ отзывов</small></div></div>
+      <div class="rating">
+        <div class="rating__avas" aria-hidden="true"><img src="assets/img/r1.jpg" alt=""><img src="assets/img/r2.jpg" alt=""><img src="assets/img/r3.jpg" alt=""></div>
+        <b>4,9</b><div><span class="stars">★★★★★</span><small>на основе 120+ отзывов</small></div>
+      </div>
     </div>
     <div class="slider" data-slider>
       <div class="slider__track">
         <figure class="rev">
           <span class="stars">★★★★★</span>
           <blockquote>Очень много практики: за день по&nbsp;десятку раз отработали СЛР и&nbsp;восстановительное положение. Через месяц пригодилось на&nbsp;даче&nbsp;— руки сделали всё сами.</blockquote>
-          <figcaption><span class="ava">АК</span><div><b>Анна Крылова</b><small>Базовый курс первой помощи</small></div></figcaption>
+          <figcaption><img class="ava" src="assets/img/r1.jpg" alt="" loading="lazy"><div><b>Анна Крылова</b><small>Базовый курс первой помощи</small></div></figcaption>
         </figure>
         <figure class="rev">
           <span class="stars">★★★★★</span>
           <blockquote>Инструкторы&nbsp;— действующие водолазы, разбирали реальные случаи с&nbsp;погружений. Rescue Diver здесь&nbsp;— это не&nbsp;галочка, а&nbsp;настоящая уверенность под водой.</blockquote>
-          <figcaption><span class="ava">ДС</span><div><b>Дмитрий Соколов</b><small>NDL Rescue Diver</small></div></figcaption>
+          <figcaption><img class="ava" src="assets/img/r2.jpg" alt="" loading="lazy"><div><b>Дмитрий Соколов</b><small>NDL Rescue Diver</small></div></figcaption>
         </figure>
         <figure class="rev">
           <span class="stars">★★★★★</span>
           <blockquote>Ходим в&nbsp;горы клубом, прошли курс всей группой. Отработали транспортировку на&nbsp;импровизированных носилках и&nbsp;помощь при переохлаждении&nbsp;— очень приземлённо и&nbsp;по&nbsp;делу.</blockquote>
-          <figcaption><span class="ava">ЕМ</span><div><b>Елена Морозова</b><small>Первая помощь при горовосхождениях</small></div></figcaption>
+          <figcaption><img class="ava" src="assets/img/r3.jpg" alt="" loading="lazy"><div><b>Елена Морозова</b><small>Первая помощь при горовосхождениях</small></div></figcaption>
         </figure>
         <figure class="rev">
           <span class="stars">★★★★★</span>
           <blockquote>Работаю на&nbsp;водной базе, удостоверение нужно было по&nbsp;работе. Ожидал формальности, а&nbsp;получил жёсткую, честную подготовку в&nbsp;бассейне и&nbsp;на&nbsp;открытой воде.</blockquote>
-          <figcaption><span class="ava">ИП</span><div><b>Игорь Павлов</b><small>Спасатель на воде</small></div></figcaption>
+          <figcaption><img class="ava" src="assets/img/r4.jpg" alt="" loading="lazy"><div><b>Игорь Павлов</b><small>Спасатель на воде</small></div></figcaption>
         </figure>
       </div>
       <div class="slider__ctrl">
         <div class="slider__bar slider__bar--dark"><i></i></div>
         <div class="slider__arrows">
-          <button class="arr arr--dark" data-prev aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M20 12H5m5-6-6 6 6 6"/></svg></button>
-          <button class="arr arr--dark" data-next aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></button>
+          <button class="arr arr--dark" data-prev aria-label="Назад"><svg><use href="#i-arr-l"/></svg></button>
+          <button class="arr arr--dark" data-next aria-label="Вперёд"><svg><use href="#i-arr"/></svg></button>
         </div>
       </div>
     </div>
+    <p class="demo">Тексты и&nbsp;фото отзывов&nbsp;— примеры для макета, заменим реальными.</p>
   </div>
 </section>
 
 <!-- ============ 8. НАШИ ДРУЗЬЯ ============ -->
-<section class="friends" aria-label="Наши друзья">
-  <div class="wrap friends__head"><p class="eyebrow"><span></span>Наши друзья и партнёры</p></div>
+<section class="friends">
+  <div class="wrap friends__head"><p class="eyebrow"><span></span>Вместе сильнее</p><h2 class="h2">Наши друзья и&nbsp;партнёры</h2></div>
   <div class="marquee">
     <div class="marquee__track">
       <span class="plogo">AQUA<b>LINE</b></span>
@@ -437,51 +465,47 @@
 </section>
 
 <!-- ============ 9. НОВОСТИ ============ -->
-<section class="sec sec--light news">
+<section class="sec sec--light news" id="news">
   <div class="wrap">
     <div class="sec__head sec__head--row">
       <div>
         <p class="eyebrow"><span></span>Журнал центра</p>
         <h2 class="h2">Последние новости</h2>
       </div>
-      <a class="btn btn--dark sec__head-btn" href="#">Все новости <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
+      <a class="btn btn--dark sec__head-btn" href="#">Все новости <svg><use href="#i-arr"/></svg></a>
     </div>
     <div class="slider" data-slider>
       <div class="slider__track">
-        <article class="ncard">
-          <div class="ncard__img" style="background-image:url(assets/img/sc-coast.svg)"></div>
-          <time>28 ноября 2026</time>
-          <h3>Открыт набор на&nbsp;зимний поток «Спасателя на&nbsp;воде»</h3>
-          <p>Занятия в&nbsp;бассейне и&nbsp;выезд на&nbsp;открытую воду. Осталось 8 мест в&nbsp;группе.</p>
-          <a class="ncard__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
-        </article>
-        <article class="ncard">
-          <div class="ncard__img" style="background-image:url(assets/img/sc-hills.svg)"></div>
-          <time>19 ноября 2026</time>
-          <h3>Экологический десант на&nbsp;Истринском водохранилище</h3>
-          <p>Волонтёры центра и&nbsp;школьники собрали более 300 кг мусора с&nbsp;береговой линии.</p>
-          <a class="ncard__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
-        </article>
-        <article class="ncard">
-          <div class="ncard__img" style="background-image:url(assets/img/sc-snow.svg)"></div>
-          <time>7 ноября 2026</time>
+        <a class="ncard" href="#">
+          <span class="ncard__img"><img src="assets/img/n-class.jpg" alt="Занятие по первой помощи" loading="lazy"><time datetime="2026-11-28">28 ноября</time></span>
+          <h3>Открыт набор на&nbsp;зимний поток базового курса первой помощи</h3>
+          <p>Занятия по&nbsp;выходным, отработка на&nbsp;манекенах. Осталось 8 мест в&nbsp;группе.</p>
+          <span class="ncard__more">Подробнее <svg><use href="#i-arr"/></svg></span>
+        </a>
+        <a class="ncard" href="#">
+          <span class="ncard__img"><img src="assets/img/n-heli-rescue.jpg" alt="Спасатель на тросе под вертолётом над морем" loading="lazy"><time datetime="2026-11-19">19 ноября</time></span>
+          <h3>Совместные учения с&nbsp;вертолётным звеном на&nbsp;открытой воде</h3>
+          <p>Слушатели «Спасателя на&nbsp;воде» отработали подъём пострадавшего на&nbsp;борт.</p>
+          <span class="ncard__more">Подробнее <svg><use href="#i-arr"/></svg></span>
+        </a>
+        <a class="ncard" href="#">
+          <span class="ncard__img"><img src="assets/img/n-snow.jpg" alt="Горные вершины" loading="lazy"><time datetime="2026-11-07">7 ноября</time></span>
           <h3>Инструкторы центра вернулись с&nbsp;Эльбруса</h3>
           <p>Отработали эвакуацию пострадавшего со&nbsp;склона и&nbsp;помощь при горной болезни на&nbsp;высоте 4100&nbsp;м.</p>
-          <a class="ncard__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
-        </article>
-        <article class="ncard">
-          <div class="ncard__img" style="background-image:url(assets/img/sc-sea.svg)"></div>
-          <time>24 октября 2026</time>
-          <h3>Бесплатный мастер-класс по&nbsp;первой помощи для&nbsp;воспитанников детских домов</h3>
-          <p>Ребята освоили базовые приёмы СЛР и&nbsp;получили сертификаты участников.</p>
-          <a class="ncard__more" href="#">Подробнее <svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></a>
-        </article>
+          <span class="ncard__more">Подробнее <svg><use href="#i-arr"/></svg></span>
+        </a>
+        <a class="ncard" href="#">
+          <span class="ncard__img"><img src="assets/img/bg-wave.jpg" alt="Морская волна" loading="lazy"><time datetime="2026-10-24">24 октября</time></span>
+          <h3>Мастер-класс по&nbsp;безопасности на&nbsp;воде для&nbsp;воспитанников детских домов</h3>
+          <p>Ребята освоили базовые приёмы самоспасения и&nbsp;получили сертификаты участников.</p>
+          <span class="ncard__more">Подробнее <svg><use href="#i-arr"/></svg></span>
+        </a>
       </div>
       <div class="slider__ctrl">
         <div class="slider__bar slider__bar--dark"><i></i></div>
         <div class="slider__arrows">
-          <button class="arr arr--dark" data-prev aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M20 12H5m5-6-6 6 6 6"/></svg></button>
-          <button class="arr arr--dark" data-next aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M4 12h15m-5-6 6 6-6 6"/></svg></button>
+          <button class="arr arr--dark" data-prev aria-label="Назад"><svg><use href="#i-arr-l"/></svg></button>
+          <button class="arr arr--dark" data-next aria-label="Вперёд"><svg><use href="#i-arr"/></svg></button>
         </div>
       </div>
     </div>
@@ -490,7 +514,7 @@
 
 <!-- ============ 10. СОЦСЕТИ ============ -->
 <section class="sec sec--dark social">
-  <div class="topo" aria-hidden="true"></div>
+  <div class="social__bg" style="background-image:url(assets/img/bg-peak.jpg)" aria-hidden="true"></div>
   <div class="wrap social__grid">
     <div class="social__txt">
       <p class="eyebrow eyebrow--light"><span></span>Наши соцсети</p>
@@ -498,14 +522,14 @@
       <p class="sec__note sec__note--light">Анонсы наборов, разборы реальных случаев, фото с&nbsp;выездов и&nbsp;благотворительных акций.</p>
     </div>
     <a class="scard scard--tg" href="#">
-      <span class="scard__ic"><svg viewBox="0 0 24 24"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM8.6 14l9.2-5.8c.4-.3.8-.1.5.2l-7.7 7-.3 3.2Z"/></svg></span>
+      <span class="scard__ic"><svg><use href="#i-tg"/></svg></span>
       <div><b>Telegram</b><small>@gektor_center</small></div>
-      <i class="scard__go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <i class="scard__go"><svg><use href="#i-go"/></svg></i>
     </a>
     <a class="scard scard--vk" href="#">
-      <span class="scard__ic"><svg viewBox="0 0 24 24"><path d="M12.8 18C6.3 18 2.6 13.5 2.4 6h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6.1h-3.4c-.7-2.3-2.6-4.1-4.9-4.3V18Z"/></svg></span>
+      <span class="scard__ic"><svg><use href="#i-vk"/></svg></span>
       <div><b>ВКонтакте</b><small>vk.com/gektor_center</small></div>
-      <i class="scard__go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
+      <i class="scard__go"><svg><use href="#i-go"/></svg></i>
     </a>
   </div>
 </section>
@@ -546,14 +570,23 @@
 
 <!-- ============ 12. SEO-ТЕКСТ ============ -->
 <section class="sec sec--paper seo">
-  <div class="wrap seo__in">
-    <h2 class="h3">Курсы первой помощи и подготовки спасателей в Москве</h2>
-    <div class="seo__txt" id="seoTxt">
-      <p>Международный центр подготовки спасателей «Гектор» проводит курсы первой доврачебной помощи, обучение спасателей на&nbsp;воде и&nbsp;специализированные программы для дайверов, водолазов, альпинистов и&nbsp;туристов. Занятия ведут действующие спасатели и&nbsp;медики, которые сами работают под водой и&nbsp;в&nbsp;горах.</p>
-      <p>Базовый курс первой помощи&nbsp;— обязательный первый шаг: слушатели осваивают сердечно-лёгочную реанимацию, помощь при кровотечениях, травмах и&nbsp;непроходимости дыхательных путей. Дальше можно выбрать направление: спасатель на&nbsp;воде, матрос-спасатель, NDL Medic First Aid, NDL Rescue Diver, водолазная медицина, первая помощь в&nbsp;походе и&nbsp;при горовосхождениях.</p>
-      <p>80% учебного времени отводится практике на&nbsp;манекенах и&nbsp;тренажёрах, в&nbsp;бассейне и&nbsp;на&nbsp;открытой воде. По&nbsp;итогам обучения выдаются удостоверения установленного образца. Центр также ведёт благотворительные программы: обучает детей-сирот, помогает ветеранам и&nbsp;поддерживает научные исследования школьников и&nbsp;студентов.</p>
+  <div class="wrap">
+    <div class="seo__card">
+      <div class="seo__top">
+        <p class="eyebrow"><span></span>Коротко о&nbsp;центре</p>
+        <h2 class="h2 seo__h">Курсы первой помощи и&nbsp;подготовки спасателей в&nbsp;Москве</h2>
+      </div>
+      <ul class="seo__facts">
+          <li><b>80%</b><span>учебного времени&nbsp;— практика на&nbsp;манекенах, в&nbsp;бассейне и&nbsp;на&nbsp;открытой воде</span></li>
+          <li><b>10</b><span>направлений подготовки&nbsp;— от&nbsp;первой помощи до&nbsp;спасательных работ</span></li>
+          <li><b>50+</b><span>лет суммарного опыта инструкторов</span></li>
+        </ul>
+      <div class="seo__txt">
+        <div class="seo__item"><span class="seo__img" style="background-image:url(assets/img/seo-team.jpg?v=3)" role="img" aria-label="Спасатели на моторной лодке выходят в прибой"></span><i>01</i><div><h3>Кто ведёт занятия</h3><p>Международный центр подготовки спасателей «Гектор» проводит курсы первой доврачебной помощи, обучение спасателей на&nbsp;воде и&nbsp;специализированные программы для дайверов, водолазов, альпинистов и&nbsp;туристов. Занятия ведут действующие спасатели и&nbsp;медики, которые сами работают под водой и&nbsp;в&nbsp;горах.</p></div></div>
+        <div class="seo__item"><span class="seo__img" style="background-image:url(assets/img/seo-cpr.jpg?v=2)" role="img" aria-label="Отработка сердечно-лёгочной реанимации на манекене"></span><i>02</i><div><h3>Программы обучения</h3><p>Базовый курс первой помощи&nbsp;— обязательный первый шаг: слушатели осваивают сердечно-лёгочную реанимацию, помощь при кровотечениях, травмах и&nbsp;непроходимости дыхательных путей. Дальше можно выбрать направление: спасатель на&nbsp;воде, матрос-спасатель, NDL Medic First Aid, NDL Rescue Diver, водолазная медицина, первая помощь в&nbsp;походе и&nbsp;при горовосхождениях.</p></div></div>
+        <div class="seo__item"><span class="seo__img" style="background-image:url(assets/img/seo-dive.jpg?v=4);background-position:center 15%" role="img" aria-label="Дайвер под водой рядом с косяком рыб"></span><i>03</i><div><h3>Практика и&nbsp;документы</h3><p>80% учебного времени отводится практике на&nbsp;манекенах и&nbsp;тренажёрах, в&nbsp;бассейне и&nbsp;на&nbsp;открытой воде. По&nbsp;итогам обучения выдаются удостоверения установленного образца. Центр также ведёт благотворительные программы: обучает детей-сирот, помогает ветеранам и&nbsp;поддерживает научные исследования школьников и&nbsp;студентов.</p></div></div>
+      </div>
     </div>
-    <button class="seo__more" id="seoMore">Читать полностью</button>
   </div>
 </section>
 
@@ -562,10 +595,17 @@
 <!-- ============ ПОДВАЛ ============ -->
 <footer class="ftr">
   <div class="wrap">
+    <div class="ftr__cta">
+      <h2 class="h2">Готовы научиться<br>спасать?</h2>
+      <div class="ftr__cta-btns">
+        <a class="btn btn--accent" href="#courses">Выбрать курс <svg><use href="#i-arr"/></svg></a>
+        <a class="btn btn--glass" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      </div>
+    </div>
     <div class="ftr__top">
       <div class="ftr__brand">
         <a class="logo logo--light" href="index.html">
-          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 2 36 11v18L20 38 4 29V11Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12v16M26 12v16M14 20h12" stroke="currentColor" stroke-width="2.4"/></svg></span>
+          <span class="logo__mark" aria-hidden="true"><svg><use href="#i-logo"/></svg></span>
           <span class="logo__txt"><b>Гектор</b><small>Международный центр подготовки спасателей</small></span>
         </a>
         <ul class="ftr__contacts">
@@ -575,8 +615,8 @@
           <li>Пн–Вс 10:00–22:00</li>
         </ul>
         <div class="soc soc--ftr">
-          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM8.6 14l9.2-5.8c.4-.3.8-.1.5.2l-7.7 7-.3 3.2Z"/></svg></a>
-          <a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 24 24"><path d="M12.8 18C6.3 18 2.6 13.5 2.4 6h3.3c.1 5.5 2.5 7.8 4.4 8.3V6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6.1h-3.4c-.7-2.3-2.6-4.1-4.9-4.3V18Z"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
+          <a href="#" aria-label="ВКонтакте"><svg><use href="#i-vk"/></svg></a>
         </div>
       </div>
       <div class="ftr__col">
@@ -598,7 +638,6 @@
         <a href="#">Сведения об образовательной организации</a>
       </div>
     </div>
-    <p class="ftr__big" aria-hidden="true">Гектор</p>
     <div class="ftr__bot">
       <span>© 2026 Международный центр подготовки спасателей «Гектор»</span>
       <a href="#">Политика конфиденциальности</a>
@@ -607,6 +646,8 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<button class="totop" type="button" aria-label="Наверх"><svg><use href="#i-up"/></svg></button>
+
+<script src="assets/js/script.js"></script>
 </body>
 </html>
