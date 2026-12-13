@@ -247,9 +247,29 @@
   /* ---------- бегущая строка: дублируем ленту ---------- */
   d.querySelectorAll('.marquee__track').forEach(function (t) { t.innerHTML += t.innerHTML; });
 
+  /* ---------- страница курса: подсветка раздела в навигации ---------- */
+  var cnav = d.querySelector('.cinfo__nav');
+  if (cnav) {
+    var links = [].slice.call(cnav.querySelectorAll('a')),
+        blocks = links.map(function (a) { return d.querySelector(a.getAttribute('href')); });
+    var spy = function () {
+      var cur = 0, line = window.innerHeight * 0.35;
+      blocks.forEach(function (b, k) { if (b && b.getBoundingClientRect().top <= line) cur = k; });
+      links.forEach(function (a, k) {
+        var on = k === cur;
+        if (on !== a.classList.contains('is-on')) {
+          a.classList.toggle('is-on', on);
+          /* на планшете меню прокручивается вбок: держим активный пункт в поле зрения */
+          if (on && cnav.scrollWidth > cnav.clientWidth) cnav.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+        }
+      });
+    };
+    window.addEventListener('scroll', spy, { passive: true }); spy();
+  }
+
   /* ---------- появление при прокрутке ---------- */
   if (!STATIC && 'IntersectionObserver' in window) {
-    var sel = '.sec__head, .about__poster, .about__body > *, .num, .advc, .adv__photo, .slider, .mintro, .mtile, .scard, .social__txt, .qa, .faq__side, .seo__card, .ftr__cta, .catalog__head, .filters, .consult__card';
+    var sel = '.sec__head, .about__poster, .about__body > *, .num, .advc, .adv__photo, .slider, .mintro, .mtile, .scard, .social__txt, .qa, .faq__side, .seo__card, .ftr__cta, .catalog__head, .filters, .consult__card, .why__txt, .why__photo, .why__stat, .cpath, .cdocs, .cblock, .tcard, .gal__it, .price, .enroll .cform';
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
